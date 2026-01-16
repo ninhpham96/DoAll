@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../TestNpoi/TestNpoi.csproj" Id="d5830c6b-f3c3-46c6-bfa5-a3954fddfb39" />
+  <Project Path="TestFluentValidation.csproj" />
+</Solution>
